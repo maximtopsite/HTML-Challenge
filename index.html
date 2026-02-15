@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Thank you for joining us for a session at Code Labs Academy!</h1>
+
+    <form>
+        <div class="sub-container">
+            <label for="session-date">Session Date:</label>
+            <input type="text" id="session-date" name="session-date" placeholder="dd / mm / yyyy">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+                <option value="other" selected>Other</option>
+            </select>
+        </div>
+        <div class="sub-container-2">
+            <label for="topics">Please mention any topics you would like to ask further questions or gather more information on.</label>
+            <div>
+            <textarea id="topics" name="topics" rows="4"></textarea>
+        </div>
+        </div>
+        <div class="sub-container-3">
+            <p>Do you study at home?</p>
+            <label><input type="radio" name="study-at-home" value="yes"> Yes</label>
+            <label><input type="radio" name="study-at-home" value="no"> No</label>
+        </div>
+        <div class="sub-container-4">
+            <p>Why are you seeking more information on these topics?</p>
+        </div>
+            <div class="sub-container-5">
+            <label class="indent"><input type="checkbox" name="reason" value="in-depth"> I am interested in a more in depth discussion</label>
+            <label class="indent-2"><input type="checkbox" name="reason" value="understand"> I didn't understand it in the session</label>
+            <label class="indent-2"><input type="checkbox" name="reason" value="phone-apps"> Phone apps</label>
+        </div>
+        <div class="sub-container-6">
+            <label for="informative">On a scale of 1 to 5*, please indicate how informative you felt the session was.</label>
+            <input type="text" id="informative" name="informative">
+        </div>
+        <div class="sub-container-6">
+            <label for="engaging">On a scale of 1 to 5*, please indicate how engaging you felt the session was.</label>
+            <input type="text" id="engaging" name="engaging">
+        </div>
+        <div class="sub-container-6">
+            <label for="recommend">On a scale of 1 to 5*, please indicate how likely you feel it is that you would recommend the course to a friend.</label>
+            <input type="text" id="recommend" name="recommend">
+        </div>
+        <div class="sub-container-2">
+            <p>Please use this space to give us any other feedback you may have.</p>
+            <textarea id="additional-feedback" name="additional-feedback" rows="5"></textarea>
+        </div>
+        <div class="sub-container-6">
+            <label for="email">Email address:</label>
+            <input type="text" id="email" name="email">
+        </div>
+        <div style="text-align: center;">
+            <button type="submit">Submit form</button>
+        </div>
+    </form>
+    </div>
+</body>
+</html>
